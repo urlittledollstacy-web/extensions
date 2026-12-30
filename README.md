@@ -44,7 +44,7 @@ sources in the app before it appears.
 ### Install
 
 ```
-https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.2.apk
+https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.3.apk
 ```
 
 ### The site refuses apps, and what this does about it
@@ -61,7 +61,7 @@ retrieves it the way a browser would. Browse, search, covers, subtitles and vide
 files are not affected: the site serves them to any client, and they are fetched
 directly.
 
-Two settings, under the source's own settings:
+The source's settings show the build that is loaded (`HentaiDB 16.3`), so an app that still answers 403 can be told apart from one that never got updated.
 
 - **Fetch pages through a reader relay** — on by default. Off, pages the site refuses
   fail with an explanation instead of going through the relay.
@@ -73,7 +73,7 @@ that service. It sees which title you are reading, not your account or device.
 
 ### Notes
 
-- Built against Aniyomi extension lib 16 (`versionName 16.2`).
+- Built against Aniyomi extension lib 16 (`versionName 16.3`).
 - Browsing, latest and search are answered from the catalogue file the site ships
   with its home page, so they need one request and work even when pages are refused.
 - Series addresses are a hash of the title's slug, the same one the site uses, so
