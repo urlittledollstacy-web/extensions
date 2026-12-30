@@ -44,7 +44,7 @@ sources in the app before it appears.
 ### Install
 
 ```
-https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.6.apk
+https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.7.apk
 ```
 
 ### The site refuses apps, and what this does about it
@@ -74,7 +74,7 @@ that service. It sees which title you are reading, not your account or device.
 
 ### Notes
 
-- Built against Aniyomi extension lib 16 (`versionName 16.6`).
+- Built against Aniyomi extension lib 16 (`versionName 16.7`).
 - Browsing, latest and search are answered from the catalogue file the site ships
   with its home page, so they need one request and work even when pages are refused.
 - Series addresses are a hash of the title's slug, the same one the site uses, so
