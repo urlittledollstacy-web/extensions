@@ -44,17 +44,42 @@ sources in the app before it appears.
 ### Install
 
 ```
-https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.0.apk
+https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.2.apk
 ```
+
+### The site refuses apps, and what this does about it
+
+Cloudflare in front of hentaidb.xyz answers **403 Forbidden** to any client whose TLS
+handshake is not a browser's. It is not about headers, cookies or rate: from one
+address, a request with a real Chrome header set gets 403 while a client that
+performs a browser's handshake gets 200 for the same page. Apps cannot reproduce that
+handshake, so series and watch pages are unreadable to them directly.
+
+This extension therefore asks for a page directly first and, when the site refuses it,
+fetches that page through a reader relay (`https://r.jina.ai/` by default), which
+retrieves it the way a browser would. Browse, search, covers, subtitles and video
+files are not affected: the site serves them to any client, and they are fetched
+directly.
+
+Two settings, under the source's own settings:
+
+- **Fetch pages through a reader relay** — on by default. Off, pages the site refuses
+  fail with an explanation instead of going through the relay.
+- **Reader relay address** — point it at your own relay if you would rather not use
+  the default.
+
+Worth knowing: with the relay on, the addresses of the pages you open pass through
+that service. It sees which title you are reading, not your account or device.
 
 ### Notes
 
-- Built against Aniyomi extension lib 16 (`versionName 16.0`).
+- Built against Aniyomi extension lib 16 (`versionName 16.2`).
 - Browsing, latest and search are answered from the catalogue file the site ships
-  with its home page, so they need one request and work offline of the site's own
-  search.
+  with its home page, so they need one request and work even when pages are refused.
 - Series addresses are a hash of the title's slug, the same one the site uses, so
   they are built rather than looked up.
+- Opening a series costs one page fetch: the detail view and the episode list share
+  it. Opening an episode costs one more.
 - Each resolution is offered once, with the site's English, Arabic and Spanish
   subtitles attached when the episode has them.
 - Signed with the same key as the Oppai Stream extension.
