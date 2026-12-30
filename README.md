@@ -21,12 +21,12 @@ https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/repo.jso
 Or install the APK directly:
 
 ```
-https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.oppai-v16.1.apk
+https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.oppai-v16.2.apk
 ```
 
 ### Notes
 
-- Built against Aniyomi extension lib 16 (`versionName 16.1`).
+- Built against Aniyomi extension lib 16 (`versionName 16.2`).
 - Videos come from the site's own player data: a direct file, or the DASH manifest,
   checked before it is offered.
 - Signed with a key kept outside this repository. An update signed with a different
