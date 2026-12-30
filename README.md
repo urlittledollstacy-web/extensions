@@ -44,7 +44,7 @@ sources in the app before it appears.
 ### Install
 
 ```
-https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.3.apk
+https://raw.githubusercontent.com/urlittledollstacy-web/extensions/main/apk/com.mediumdev.scancore.hentaidb-v16.4.apk
 ```
 
 ### The site refuses apps, and what this does about it
@@ -57,11 +57,12 @@ handshake, so series and watch pages are unreadable to them directly.
 
 This extension therefore asks for a page directly first and, when the site refuses it,
 fetches that page through a reader relay (`https://r.jina.ai/` by default), which
-retrieves it the way a browser would. Browse, search, covers, subtitles and video
+retrieves it the way a browser would. Both ways a host can fetch a page go through the
+same fallback: the source's own calls, and the page requests a host makes itself. Browse, search, covers, subtitles and video
 files are not affected: the site serves them to any client, and they are fetched
 directly.
 
-The source's settings show the build that is loaded (`HentaiDB 16.3`), so an app that still answers 403 can be told apart from one that never got updated.
+The source's settings show the build that is loaded (`HentaiDB 16.4`), so an app that still answers 403 can be told apart from one that never got updated.
 
 - **Fetch pages through a reader relay** — on by default. Off, pages the site refuses
   fail with an explanation instead of going through the relay.
@@ -73,7 +74,7 @@ that service. It sees which title you are reading, not your account or device.
 
 ### Notes
 
-- Built against Aniyomi extension lib 16 (`versionName 16.3`).
+- Built against Aniyomi extension lib 16 (`versionName 16.4`).
 - Browsing, latest and search are answered from the catalogue file the site ships
   with its home page, so they need one request and work even when pages are refused.
 - Series addresses are a hash of the title's slug, the same one the site uses, so
